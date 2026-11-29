@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smooth Zoom Camera</string>
+    <string name="record">Registra video</string>
+    <string name="stop">Ferma registrazione</string>
+    <string name="switch_camera">Cambia fotocamera</string>
+    <string name="permissions_denied">Servono i permessi fotocamera e microfono</string>
+    <string name="session_failed">Impossibile avviare la sessione camera</string>
+    <string name="recording_started">Registrazione avviata</string>
+    <string name="recording_saved">Video salvato in Galleria → Movies/SmoothZoom</string>
+    <string name="recording_failed">Errore durante la registrazione</string>
+</resources>
